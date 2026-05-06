@@ -1,0 +1,14 @@
+.wrapper { padding: 1rem 2rem; }
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 0.3rem;
+  color: #f0f0f0;
+  font-size: 1rem;
+}
+.input:focus {
+  outline: none;
+  border-color: #c8f135;
+}
